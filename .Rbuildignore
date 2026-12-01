@@ -1,0 +1,6 @@
+^LICENSE\.md$
+^CHANGELOG\.md$
+^\.github$
+^.*\.Rproj$
+^\.Rproj\.user$
+^\.DS_Store$
